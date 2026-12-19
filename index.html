@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio pribadi Mukhammad Alfin Hidayatulloh — Desain, Editing, Pengalaman Organisasi & Lintas Bidang">
+  <title>Mukhammad Alfin Hidayatulloh — Portofolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Indikator Progres Scroll -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigasi Utama -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#profil" class="brand" aria-label="Kembali ke bagian profil">
+        alfin<span class="brand-dot">.</span>
+      </a>
+
+      <nav class="nav-links" id="navMenu" aria-label="Navigasi utama">
+        <a href="#profil" class="nav-link active">Profil</a>
+        <a href="#skill" class="nav-link">Skill</a>
+        <a href="#proyek" class="nav-link">Proyek</a>
+        <a href="#pengalaman" class="nav-link">Pengalaman</a>
+        <a href="#kontak" class="nav-link">Kontak</a>
+        <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn theme-btn"
+          id="themeToggle"
+          aria-label="Ubah tema warna"
+          title="Ubah mode terang / gelap"
+        >
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn nav-toggle"
+          id="navToggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. PROFIL -->
+    <section class="hero" id="profil">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill hero-anim" style="--delay: 0.04s">
+            <span class="status-dot" aria-hidden="true"></span>
+            Alumni SMK DKV &bull; Desain &amp; Editing
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-line-mask">
+              <span class="hero-line-inner" style="--delay: 0.1s">Halo, saya</span>
+            </span>
+            <span class="hero-line-mask">
+              <span class="hero-line-inner text-accent" style="--delay: 0.2s">Mukhammad Alfin Hidayatulloh.</span>
+            </span>
+          </h1>
+
+          <p class="hero-subtitle hero-anim" style="--delay: 0.3s">
+            Lulusan SMK jurusan Desain Komunikasi Visual (DKV) yang aktif di bidang kreatif dan terbiasa beradaptasi di berbagai lingkungan kerja—mulai dari freelance desain dan editing, organisasi sekolah, industri, sales, hingga operasional kitchen kafe.
+          </p>
+
+          <div class="hero-actions hero-anim" style="--delay: 0.38s">
+            <a href="#proyek" class="btn btn-primary btn-magnetic">Lihat Proyek</a>
+            <a href="#kontak" class="btn btn-secondary btn-magnetic">Hubungi Saya</a>
+          </div>
+        </div>
+
+        <div class="hero-card-wrap hero-anim" style="--delay: 0.24s">
+          <div class="hero-card" id="tiltCard">
+            <div class="hero-card-glare" aria-hidden="true"></div>
+
+            <div class="avatar-frame">
+              <!-- GANTI FOTO: Simpan fotomu di assets/foto.jpg, hapus komentar <img> di bawah, lalu hapus blok <svg> -->
+              <!-- <img src="assets/foto.jpg" alt="Foto profil Mukhammad Alfin Hidayatulloh" class="avatar-img"> -->
+              <svg class="avatar-placeholder" viewBox="0 0 240 240" role="img" aria-label="Ilustrasi monogram MAH">
+                <defs>
+                  <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#0f766e" stop-opacity="0.16" />
+                    <stop offset="100%" stop-color="#0f766e" stop-opacity="0.04" />
+                  </linearGradient>
+                </defs>
+                <rect width="240" height="240" rx="20" fill="url(#avatarGrad)" />
+                <circle cx="120" cy="92" r="36" fill="#0f766e" fill-opacity="0.2" />
+                <path d="M52 204c10-38 38-58 68-58s58 20 68 58" fill="#0f766e" fill-opacity="0.2" />
+                <text x="120" y="130" text-anchor="middle" font-size="30" font-weight="700" fill="#0f766e" font-family="ui-monospace, monospace">MAH</text>
+              </svg>
+            </div>
+
+            <div class="profile-meta">
+              <div class="meta-row">
+                <span class="meta-label">Latar Belakang</span>
+                <span class="meta-value">SMK &mdash; Jurusan DKV</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-label">Organisasi</span>
+                <span class="meta-value">MPK &amp; MevicOne</span>
+              </div>
+              <div class="meta-row">
+                <span class="meta-label">Pengalaman</span>
+                <span class="meta-value">Kreatif, Industri, Sales &amp; Kafe</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT THE SKILL -->
+    <section class="section section-alt" id="skill">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 &mdash; About the Skill</span>
+          <h2 class="section-title">Tentang Kemampuan &amp; Keahlian</h2>
+          <p class="section-lead">
+            Bekal jurusan DKV dan pengalaman freelance mengasah kepekaan visual serta editing saya. Sementara pengalaman di organisasi sekolah, industri (PT. YMPI), sales, dan kitchen kafe membentuk disiplin kerja, komunikasi yang jelas, serta kemampuan tetap sigap saat bekerja bersama tim.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal" style="--reveal-delay: 0s">
+            <h3 class="skill-card-title">Kreatif &amp; Visual</h3>
+            <div class="skill-bars">
+              <div class="skill-bar-item">
+                <div class="skill-bar-head">
+                  <span>Desain Grafis &amp; Layout</span>
+                  <span class="skill-tag-text">Fokus Utama</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" data-level="88"></div>
+                </div>
+              </div>
+
+              <div class="skill-bar-item">
+                <div class="skill-bar-head">
+                  <span>Editing Foto &amp; Video</span>
+                  <span class="skill-tag-text">Fokus Utama</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" data-level="84"></div>
+                </div>
+              </div>
+
+              <div class="skill-bar-item">
+                <div class="skill-bar-head">
+                  <span>Dokumentasi &amp; Liputan</span>
+                  <span class="skill-tag-text">Terlatih</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" data-level="80"></div>
+                </div>
+              </div>
+
+              <div class="skill-bar-item">
+                <div class="skill-bar-head">
+                  <span>HTML, CSS &amp; JS Dasar</span>
+                  <span class="skill-tag-text">Dasar</span>
+                </div>
+                <div class="skill-track">
+                  <div class="skill-fill" data-level="62"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-card reveal" style="--reveal-delay: 0.08s">
+            <h3 class="skill-card-title">Soft Skill Lintas Bidang</h3>
+            <ul class="soft-skill-list">
+              <li>
+                <strong>Disiplin &amp; Teliti</strong>
+                <span>Terbentuk dari standar kerja dan alur produksi di lingkungan industri (PT. YMPI).</span>
+              </li>
+              <li>
+                <strong>Komunikasi &amp; Pelayanan</strong>
+                <span>Terlatih melalui peran sales saat berinteraksi langsung dengan pelanggan serta koordinasi di MPK.</span>
+              </li>
+              <li>
+                <strong>Sigap &amp; Kerja Tim</strong>
+                <span>Terbiasa menjaga kecepatan dan koordinasi di jam sibuk kitchen kafe maupun liputan MevicOne.</span>
+              </li>
+              <li>
+                <strong>Adaptif &amp; Manajemen Waktu</strong>
+                <span>Menyelesaikan revisi dan tenggat proyek freelance secara mandiri dan teratur.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="skill-card skill-card-tools reveal" style="--reveal-delay: 0.16s">
+            <h3 class="skill-card-title">Tools &amp; Media Kerja</h3>
+            <p class="skill-card-desc">
+              Perangkat lunak dan ranah media yang umum digunakan dalam proses desain, editing, dan dokumentasi.
+            </p>
+            <ul class="tool-chips">
+              <li style="--i: 0">Canva</li>
+              <li style="--i: 1">Adobe Photoshop</li>
+              <li style="--i: 2">Adobe Illustrator</li>
+              <li style="--i: 3">Premiere / CapCut</li>
+              <li style="--i: 4">Fotografi &amp; Kamera</li>
+              <li style="--i: 5">Tipografi &amp; Komposisi</li>
+              <li style="--i: 6">Konten Media Sosial</li>
+              <li style="--i: 7">Visual Studio Code</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PROYEK -->
+    <section class="section" id="proyek">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-kicker">02 &mdash; Proyek</span>
+            <h2 class="section-title">Karya &amp; Proyek Pilihan</h2>
+          </div>
+
+          <div class="filter-bar" id="projectFilters" role="group" aria-label="Filter kategori proyek">
+            <button type="button" class="filter-btn active" data-filter="semua">Semua</button>
+            <button type="button" class="filter-btn" data-filter="desain">Desain</button>
+            <button type="button" class="filter-btn" data-filter="editing">Editing</button>
+            <button type="button" class="filter-btn" data-filter="dokumentasi">Dokumentasi</button>
+            <button type="button" class="filter-btn" data-filter="web">Web</button>
+          </div>
+        </div>
+
+        <div class="project-grid" id="projectGrid"></div>
+        <noscript>
+          <p class="noscript-note">Aktifkan JavaScript di browser untuk menampilkan daftar proyek.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- 4. PENGALAMAN -->
+    <section class="section section-alt" id="pengalaman">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-kicker">03 &mdash; Pengalaman</span>
+            <h2 class="section-title">Pengalaman Kerja, Organisasi &amp; Pendidikan</h2>
+          </div>
+
+          <div class="filter-bar" id="expFilters" role="group" aria-label="Filter jenis pengalaman">
+            <button type="button" class="filter-btn active" data-filter="semua">Semua</button>
+            <button type="button" class="filter-btn" data-filter="kerja">Kerja</button>
+            <button type="button" class="filter-btn" data-filter="organisasi">Organisasi</button>
+            <button type="button" class="filter-btn" data-filter="pendidikan">Pendidikan</button>
+          </div>
+        </div>
+
+        <div class="exp-list" id="expList"></div>
+        <noscript>
+          <p class="noscript-note">Aktifkan JavaScript di browser untuk menampilkan riwayat pengalaman.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- 5. KONTAK -->
+    <section class="section" id="kontak">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 &mdash; Kontak</span>
+          <h2 class="section-title">Kontak &amp; Media Sosial</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal" style="--reveal-delay: 0s">
+            <p class="contact-intro">
+              Tertarik berdiskusi soal proyek desain, editing, dokumentasi, atau peluang kerja sama lainnya? Silakan hubungi saya melalui email, media sosial, atau form di samping.
+            </p>
+
+            <!-- GANTI: Ganti alamat email di bawah dengan email aktifmu -->
+            <div class="contact-box">
+              <span class="contact-box-label">Email</span>
+              <div class="email-row">
+                <a href="mailto:alfin.hidayatulloh@email.com" class="email-link" id="emailText">
+                  alfin.hidayatulloh@email.com
+                </a>
+                <button type="button" class="btn-copy" id="copyEmailBtn" aria-label="Salin alamat email">
+                  Salin
+                </button>
+              </div>
+            </div>
+
+            <div class="social-block">
+              <span class="contact-box-label">Media Sosial</span>
+              <!-- GANTI: Ubah setiap href dengan tautan profil aslimu -->
+              <div class="social-links">
+                <a href="https://instagram.com/username-kamu" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                  <span>Instagram</span>
+                </a>
+
+                <a href="https://linkedin.com/in/username-kamu" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+
+                <a href="https://github.com/username-kamu" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" style="--reveal-delay: 0.1s" novalidate>
+            <div class="form-group">
+              <label for="nameInput">Nama</label>
+              <input type="text" id="nameInput" name="name" placeholder="Nama lengkap kamu" autocomplete="name">
+              <span class="field-error" id="nameError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="emailInput">Email</label>
+              <input type="email" id="emailInput" name="email" placeholder="nama@email.com" autocomplete="email">
+              <span class="field-error" id="emailError" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="messageInput">Pesan</label>
+              <textarea id="messageInput" name="message" rows="4" placeholder="Ceritakan kebutuhan atau pesanmu di sini..."></textarea>
+              <span class="field-error" id="messageError" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Kirim Pesan</button>
+            <p class="form-note">
+              Catatan: Form ini memakai validasi sisi klien (mode demo, belum terhubung ke server email).
+            </p>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Mukhammad Alfin Hidayatulloh. Dibuat dengan HTML, CSS &amp; JavaScript.</p>
+      <a href="#profil" class="back-top">Kembali ke atas &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Proyek -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-panel">
+      <button type="button" class="icon-btn modal-close" id="modalClose" aria-label="Tutup detail proyek">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-meta">
+        <span class="project-tag" id="modalTag">Desain</span>
+        <span class="modal-label-text" id="modalPeriod">Freelance</span>
+      </div>
+      <h3 class="modal-title" id="modalTitle">Judul Proyek</h3>
+      <p class="modal-desc" id="modalDesc">Deskripsi proyek.</p>
+      <p class="modal-role"><strong>Peran:</strong> <span id="modalRole">-</span></p>
+      <div class="modal-tools" id="modalTools"></div>
+    </div>
+  </div>
+
+  <!-- Notifikasi Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
